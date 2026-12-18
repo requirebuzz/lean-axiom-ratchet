@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lean-axiom-ratchet"
+version = "0.1.0rc1"
+description = "A no-new-sorry CI policy over Lean 4 axiom-audit JSON reports"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = []
+
+[project.scripts]
+lean-axiom-ratchet = "lean_axiom_ratchet.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
