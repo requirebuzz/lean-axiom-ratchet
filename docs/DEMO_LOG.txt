@@ -1,0 +1,34 @@
+=== BASELINE ===
+{
+  "min_audited": 12,
+  "pending": [
+    "Demo.legacyA",
+    "Demo.usesA"
+  ],
+  "root": "Demo",
+  "schema": "lean-axiom-ratchet/v1"
+}
+=== TRACKED DEBT ===
+PASS: debt policy satisfied (NOT a proof-validity certificate)
+Root: Demo | audited: 12 | remaining sorry-tainted declarations: 2
+=== EQUAL-COUNT REGRESSION (expected exit 1) ===
+FAIL: proof-debt policy
+Root: Demo | audited: 12 | remaining sorry-tainted declarations: 2
+NEW: Demo.newClaim
+UNTRACKED: Demo.newClaim
+RESOLVED: Demo.usesA
+STALE: Demo.usesA
+=== NATIVE AXIOM (expected exit 1) ===
+FAIL: proof-debt policy
+Root: Demo | audited: 12 | remaining sorry-tainted declarations: 2
+FORBIDDEN: Demo.legacyA: Demo.legacyA._native.native_decide.ax_1
+=== FIXED DEBT, BASELINE NOT TIGHTENED (expected exit 1) ===
+FAIL: proof-debt policy
+Root: Demo | audited: 12 | remaining sorry-tainted declarations: 1
+RESOLVED: Demo.usesA
+STALE: Demo.usesA
+=== TIGHTEN AND VERIFY (expected exit 0) ===
+PASS: debt policy satisfied (NOT a proof-validity certificate)
+Root: Demo | audited: 12 | remaining sorry-tainted declarations: 1
+RESOLVED: Demo.usesA
+ALL DEMO EXPECTATIONS MET

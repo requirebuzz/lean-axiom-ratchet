@@ -1,0 +1,42 @@
+test_end_to_end (test_ratchet.CLITests.test_end_to_end) ... ok
+test_version (test_ratchet.CLITests.test_version) ... ok
+test_candidate_cannot_expand (test_ratchet.PolicyTests.test_candidate_cannot_expand) ... ok
+test_candidate_cannot_remove_live_debt (test_ratchet.PolicyTests.test_candidate_cannot_remove_live_debt) ... ok
+test_custom_axiom_never_grandfathered (test_ratchet.PolicyTests.test_custom_axiom_never_grandfathered) ... ok
+test_equal_count_swap_fails (test_ratchet.PolicyTests.test_equal_count_swap_fails) ... ok
+test_exhaustive_set_policy (test_ratchet.PolicyTests.test_exhaustive_set_policy) ... ok
+test_full_clean_passes (test_ratchet.PolicyTests.test_full_clean_passes) ... ok
+test_init (test_ratchet.PolicyTests.test_init) ... ok
+test_init_refuses_native_or_custom (test_ratchet.PolicyTests.test_init_refuses_native_or_custom) ... ok
+test_native_axioms_never_grandfathered (test_ratchet.PolicyTests.test_native_axioms_never_grandfathered) ... ok
+test_new_transitive_debt_fails (test_ratchet.PolicyTests.test_new_transitive_debt_fails) ... ok
+test_removed_debt_cannot_reappear (test_ratchet.PolicyTests.test_removed_debt_cannot_reappear) ... ok
+test_resolved_debt_requires_tighten (test_ratchet.PolicyTests.test_resolved_debt_requires_tighten) ... ok
+test_root_mismatch (test_ratchet.PolicyTests.test_root_mismatch) ... ok
+test_scope_floor_can_rise (test_ratchet.PolicyTests.test_scope_floor_can_rise) ... ok
+test_scope_floor_cannot_be_lowered_in_candidate (test_ratchet.PolicyTests.test_scope_floor_cannot_be_lowered_in_candidate) ... ok
+test_scope_floor_rejects_reduced_count (test_ratchet.PolicyTests.test_scope_floor_rejects_reduced_count) ... ok
+test_tighten_refuses_regression (test_ratchet.PolicyTests.test_tighten_refuses_regression) ... ok
+test_tracked_debt_passes_but_is_visible (test_ratchet.PolicyTests.test_tracked_debt_passes_but_is_visible) ... ok
+test_bad_field_types (test_ratchet.ReportTests.test_bad_field_types) ... ok
+test_baseline_schema_strict (test_ratchet.ReportTests.test_baseline_schema_strict) ... ok
+test_clean (test_ratchet.ReportTests.test_clean) ... ok
+test_duplicate_declaration_rejected (test_ratchet.ReportTests.test_duplicate_declaration_rejected) ... ok
+test_duplicate_json_keys_and_nonfinite_values (test_ratchet.ReportTests.test_duplicate_json_keys_and_nonfinite_values) ... ok
+test_duplicated_allowlist_rejected (test_ratchet.ReportTests.test_duplicated_allowlist_rejected) ... ok
+test_empty_audit_rejected (test_ratchet.ReportTests.test_empty_audit_rejected) ... ok
+test_empty_or_allowed_violation_rejected (test_ratchet.ReportTests.test_empty_or_allowed_violation_rejected) ... ok
+test_false_ok_rejected (test_ratchet.ReportTests.test_false_ok_rejected) ... ok
+test_hidden_global_axiom_rejected (test_ratchet.ReportTests.test_hidden_global_axiom_rejected) ... ok
+test_hidden_violation_rejected (test_ratchet.ReportTests.test_hidden_violation_rejected) ... ok
+test_missing_allowlist_rejected (test_ratchet.ReportTests.test_missing_allowlist_rejected) ... ok
+test_too_many_violations (test_ratchet.ReportTests.test_too_many_violations) ... ok
+test_unicode_quoted_names (test_ratchet.ReportTests.test_unicode_quoted_names) ... ok
+test_upstream_error_rejected (test_ratchet.ReportTests.test_upstream_error_rejected) ... ok
+test_upstream_violation_schema (test_ratchet.ReportTests.test_upstream_violation_schema) ... ok
+test_widened_allowlist_rejected (test_ratchet.ReportTests.test_widened_allowlist_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 37 tests in 0.389s
+
+OK
