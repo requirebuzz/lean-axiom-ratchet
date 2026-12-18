@@ -1,0 +1,30 @@
+{
+  "root": "Demo",
+  "allowed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "audited": 12,
+  "ok": false,
+  "axiomsUsed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext",
+    "sorryAx"
+  ],
+  "violations": [
+    {
+      "decl": "Demo.legacyA",
+      "axioms": [
+        "sorryAx"
+      ]
+    },
+    {
+      "decl": "Demo.usesA",
+      "axioms": [
+        "sorryAx"
+      ]
+    }
+  ]
+}
